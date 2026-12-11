@@ -99,14 +99,30 @@
   }
 }
 
-.filter-1 { filter: contrast(1.05); }
-.filter-2 { filter: grayscale(0.65); }
-.filter-3 { filter: saturate(1.6); }
-.filter-4 { filter: sepia(0.55); }
-.filter-5 { filter: hue-rotate(25deg); }
-.filter-6 { filter: brightness(1.15); }
-.filter-7 { filter: blur(1px) saturate(0.75); }
-.filter-8 { filter: contrast(1.14) saturate(1.25); }
+.filter-1 {
+  filter: contrast(1.05);
+}
+.filter-2 {
+  filter: grayscale(0.65);
+}
+.filter-3 {
+  filter: saturate(1.6);
+}
+.filter-4 {
+  filter: sepia(0.55);
+}
+.filter-5 {
+  filter: hue-rotate(25deg);
+}
+.filter-6 {
+  filter: brightness(1.15);
+}
+.filter-7 {
+  filter: blur(1px) saturate(0.75);
+}
+.filter-8 {
+  filter: contrast(1.14) saturate(1.25);
+}
 
 .card__content {
   display: grid;
