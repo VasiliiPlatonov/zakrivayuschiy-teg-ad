@@ -10,3 +10,4 @@
 Для локального просмотра откройте `index.html` через локальный HTTP-сервер. Например, выполните `python -m http.server 8000` в папке проекта и откройте `http://localhost:8000`.
 
 [Репозиторий проекта](https://github.com/VasiliiPlatonov/zakrivayuschiy-teg-ad)
+[Открыть опубликованный сайт](https://vasiliiplatonov.github.io/zakrivayuschiy-teg-ad/)
